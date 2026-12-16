@@ -1,0 +1,2 @@
+# emtia_ticaret
+
