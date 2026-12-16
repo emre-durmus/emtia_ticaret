@@ -1,0 +1,85 @@
+{
+ "embed_model": "bge-m3",
+ "chunk": 400,
+ "ortusme": 50,
+ "olusturma": "2026-12-16T21:23:57",
+ "parcalar": [
+  {
+   "kaynak": "siparis/siparis_iptal_iade.md#Sipariş iptali",
+   "dosya": "siparis/siparis_iptal_iade.md",
+   "baslik": "Sipariş iptali",
+   "dokuman": "Sipariş İptali ve İade",
+   "kategori": "siparis",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-01",
+   "parca_no": 1,
+   "metin": "- Kargoya verilmemiş siparişler iptal edilebilir.\n- Kargoya verilen siparişler iptal edilemez, teslimden sonra iade süreci başlatılabilir.\n- İptal talebi bir temsilci tarafından işleme alınır.\n- Ödemesi tamamlanmamış siparişlerde iptal işlemi için ödeme iadesi gerekmez."
+  },
+  {
+   "kaynak": "siparis/siparis_iptal_iade.md#İade koşulları",
+   "dosya": "siparis/siparis_iptal_iade.md",
+   "baslik": "İade koşulları",
+   "dokuman": "Sipariş İptali ve İade",
+   "kategori": "siparis",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-01",
+   "parca_no": 1,
+   "metin": "- İade talebi, teslim tarihinden itibaren 14 gün içinde yapılabilir.\n- Ürün kullanılmamış ve orijinal ambalajında olmalıdır.\n- İade talebi bir temsilci tarafından değerlendirilir.\n- Onaylanan iadelerde ödeme, 10 iş günü içinde aynı ödeme yöntemine geri yapılır."
+  },
+  {
+   "kaynak": "siparis/siparis_takip.md#Sipariş durumları",
+   "dosya": "siparis/siparis_takip.md",
+   "baslik": "Sipariş durumları",
+   "dokuman": "Sipariş Takibi",
+   "kategori": "siparis",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-01",
+   "parca_no": 1,
+   "metin": "- Hazırlanıyor: Sipariş alındı, ürünler sevkiyata hazırlanıyor.\n- Kargoda: Sipariş yola çıktı. Takip numarası ile teslimat süreci izlenebilir.\n- Teslim edildi: Sipariş teslim alındı.\n- Ödeme bekleniyor: Ödeme tamamlanana kadar sipariş sevkiyata çıkmaz."
+  },
+  {
+   "kaynak": "siparis/siparis_takip.md#Takip numarası ve teslimat",
+   "dosya": "siparis/siparis_takip.md",
+   "baslik": "Takip numarası ve teslimat",
+   "dokuman": "Sipariş Takibi",
+   "kategori": "siparis",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-01",
+   "parca_no": 1,
+   "metin": "- Takip numarası, sipariş kargoya verildikten sonra oluşur.\n- Tahmini teslim tarihi sipariş kaydında görünür.\n- Kargoya verilmemiş siparişlerde takip numarası bulunmaz."
+  },
+  {
+   "kaynak": "hesap/hesap_onay_ve_guncelleme.md#Hesap onayı",
+   "dosya": "hesap/hesap_onay_ve_guncelleme.md",
+   "baslik": "Hesap onayı",
+   "dokuman": "Hesap Onayı, Askıya Alma ve Bilgi Güncelleme",
+   "kategori": "hesap",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-01",
+   "parca_no": 1,
+   "metin": "- Yeni hesaplar, kimlik belgesi incelendikten sonra onaylanır.\n- Onay bekleyen hesaplarda günlük işlem limiti düşük tutulur.\n- Onay süreci bir temsilci tarafından yürütülür."
+  },
+  {
+   "kaynak": "hesap/hesap_onay_ve_guncelleme.md#Hesabın askıya alınması",
+   "dosya": "hesap/hesap_onay_ve_guncelleme.md",
+   "baslik": "Hesabın askıya alınması",
+   "dokuman": "Hesap Onayı, Askıya Alma ve Bilgi Güncelleme",
+   "kategori": "hesap",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-01",
+   "parca_no": 1,
+   "metin": "- Şüpheli giriş denemesi gibi güvenlik durumlarında hesap askıya alınabilir.\n- Askıdaki hesapla işlem yapılamaz.\n- Askının kaldırılması için kimlik doğrulaması gerekir ve talep bir temsilci tarafından değerlendirilir."
+  },
+  {
+   "kaynak": "hesap/hesap_onay_ve_guncelleme.md#Bilgi güncelleme",
+   "dosya": "hesap/hesap_onay_ve_guncelleme.md",
+   "baslik": "Bilgi güncelleme",
+   "dokuman": "Hesap Onayı, Askıya Alma ve Bilgi Güncelleme",
+   "kategori": "hesap",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-01",
+   "parca_no": 1,
+   "metin": "- Telefon ve e-posta güncellemesi için doğrulama yapılması gerekir.\n- Güncelleme talebi bir temsilci tarafından işleme alınır.\n- Kimlik numarası gibi kişisel bilgiler sohbet üzerinden paylaşılmaz."
+  }
+ ]
+}

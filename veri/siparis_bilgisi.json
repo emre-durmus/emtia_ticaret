@@ -1,0 +1,64 @@
+[
+  {
+    "kullanici_no": "P0001",
+    "siparisler": [
+      {
+        "siparis_no": "S-10001",
+        "tarih": "2026-11-28",
+        "urunler": ["Nervürlü İnşaat Demiri 12 mm (25 ton)", "Çelik Hasır Q188 (10 ton)"],
+        "tutar": 977500.00,
+        "odeme_durumu": "ödendi",
+        "durum": "kargoda",
+        "takip_no": "OK0000000001",
+        "tahmini_teslim": "2026-12-04"
+      },
+      {
+        "siparis_no": "S-09874",
+        "tarih": "2026-11-10",
+        "urunler": ["Alüminyum Profil (2 ton)"],
+        "tutar": 210000.00,
+        "odeme_durumu": "ödendi",
+        "durum": "teslim edildi",
+        "teslim_tarihi": "2026-11-14"
+      }
+    ]
+  },
+  {
+    "kullanici_no": "P0002",
+    "siparisler": [
+      {
+        "siparis_no": "S-10045",
+        "tarih": "2026-11-18",
+        "urunler": ["Paslanmaz Çelik Levha 304 (5 ton)", "Alüminyum Levha (3 ton)"],
+        "tutar": 915000.00,
+        "odeme_durumu": "ödendi",
+        "durum": "gecikmiş",
+        "takip_no": "OK0000000002",
+        "tahmini_teslim": "2026-11-25"
+      },
+      {
+        "siparis_no": "S-09650",
+        "tarih": "2026-10-22",
+        "urunler": ["Galvaniz Sac (4 ton)"],
+        "tutar": 152000.00,
+        "odeme_durumu": "iade edildi",
+        "durum": "iade tamamlandı",
+        "iade_nedeni": "Ürün hasarlı geldi",
+        "iade_tarihi": "2026-10-30"
+      }
+    ]
+  },
+  {
+    "kullanici_no": "P0003",
+    "siparisler": [
+      {
+        "siparis_no": "S-10102",
+        "tarih": "2026-12-01",
+        "urunler": ["Nervürlü İnşaat Demiri 16 mm (40 ton)"],
+        "tutar": 1080000.00,
+        "odeme_durumu": "ödeme bekleniyor",
+        "durum": "hazırlanıyor"
+      }
+    ]
+  }
+]

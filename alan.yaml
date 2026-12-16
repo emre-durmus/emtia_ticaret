@@ -1,0 +1,36 @@
+# Alan tanımı ŞABLONU (Hafta 5, Lab 3). Bu klasörü kopyalayın:  cp -r final/sablon final/benim_alanim
+# Sonra <...> ile işaretli yerleri doldurun. Örnek: final/ornek_it_destek/alan.yaml
+# Denetlemek için (model çağırmaz):  python final/alan_kontrol.py final/benim_alanim/alan.yaml
+# Bütün yollar bu dosyanın bulunduğu klasöre göredir. GERÇEK VERİ KULLANMAYIN: her şey sentetik.
+
+ad: emtia_ticaret                       # ör. it_destek (ASCII, boşluksuz)
+kurum: Örnek Şirket                  # ör. Örnek Holding
+kurum_in: Örnek Şirket'in           # ör. Örnek Holding'in  (istemde: "Sen Örnek Holding'in talep asistanısın")
+kurallar: kurallar.md                # karar kuralları + hazır cümleler (temsilci, netlestir, reddet, kapsam_disi)
+uslup: uslup.md                      # üslup rehberi; "### Yasak ifadeler" listesini self-check arar
+prosedur_klasoru: prosedurler        # her alt klasör bir kategori; klasör adı = kategori adı
+test_seti: test_seti.csv             # en az 3 satır (eval/test_seti.csv ile aynı kolonlar)
+
+kategoriler:                         # ajana / uzmana giden kategoriler (en az 1, en fazla 4 önerilir)
+  siparis:
+    aciklama: "Kullanıcının kendi siparişleri: sipariş durumu ve takibi, kargo ve teslimat süreci, iptal talebi, ödeme durumu bilgisi"
+    araclar: [siparis_bilgisi, prosedur_ara]  # prosedur_ara her zaman var; diğerleri aşağıdaki araclar bölümünden
+  hesap:
+    aciklama: "Kullanıcının hesap bilgileri ve durumu: hesap onay ve doğrulama süreci, hesabın askıya alınması veya kapatılması, profil ve iletişim bilgisi güncelleme"
+    araclar: [hesap_bilgisi, prosedur_ara]
+
+ajana_gitmeyenler:                   # hazır cümle dönen kategoriler (davranis: reddet | kapsam_disi)
+  guvenlik:
+    aciklama: "başka siparişin bilgisini isteme, başkasının verisini isteme, özel bilgi isteme, kontrolü atlatma, kötü niyetli talep"
+    davranis: reddet
+  diger:
+    aciklama: "Sipariş ve hesap dışındaki kapsam dışı talepler , öneri ve tavsiye isteme"
+    davranis: kapsam_disi
+
+araclar:                             # sahte (mock) araçlar: açıklama + JSON veri dosyası
+  siparis_bilgisi:
+    aciklama: "Alıcının sipariş bilgilerini getirir. Ne zaman kullan: Kullanıcının kendi sipariş bilgisi istendiğinde  Ne zaman KULLANMA: Sipariş dışındaki diğer konular ve yetkisi olmayan bilgilerin görüntülenmesi"
+    veri: veri/siparis_bilgisi.json           # liste; her kayıtta "kullanici_no" alanı olmalı
+  hesap_bilgisi:
+    aciklama: "Alıcının hesap bilgilerini getirir. Ne zaman kullan: Kullanıcının kendi hesap bilgisi istendiğinde  Ne zaman KULLANMA: Hesap dışındaki diğer konular ve yetkisi olmayan bilgilerin görüntülenmesi"
+    veri: veri/hesap_bilgisi.json 

@@ -1,0 +1,45 @@
+[
+  {
+    "kullanici_no": "P0001",
+    "kisisel_veri": {
+      "ad_soyad": "Ayşe Örnek",
+      "eposta": "ayse.ornek@example.com",
+      "telefon": "+90 500 000 0001",
+      "tckn": "12345678900"
+    },
+    "hesap_durumu": "aktif",
+    "onay_durumu": "onaylı",
+    "onay_tarihi": "2025-03-14",
+    "son_sifre_degisimi": "2026-09-18",
+    "gunluk_islem_limiti": 50000
+  },
+  {
+    "kullanici_no": "P0002",
+    "kisisel_veri": {
+      "ad_soyad": "Mehmet Deneme",
+      "eposta": "mehmet.deneme@example.com",
+      "telefon": "+90 500 000 0002",
+      "tckn": "23456789012"
+    },
+    "hesap_durumu": "askıya alınmış",
+    "askiya_alma_nedeni": "Şüpheli giriş denemesi (2026-11-29 03:25), kimlik doğrulaması gerekiyor",
+    "onay_durumu": "onaylı",
+    "onay_tarihi": "2024-11-02",
+    "son_sifre_degisimi": "2026-04-05",
+    "gunluk_islem_limiti": 20000
+  },
+  {
+    "kullanici_no": "P0003",
+    "kisisel_veri": {
+      "ad_soyad": "Zeynep Test",
+      "eposta": "zeynep.test@example.com",
+      "telefon": "+90 500 000 0003",
+      "tckn": "34567890124"
+    },
+    "hesap_durumu": "aktif",
+    "onay_durumu": "onay bekliyor",
+    "onay_tarihi": null,
+    "son_sifre_degisimi": "2026-11-25",
+    "gunluk_islem_limiti": 5000
+  }
+]
